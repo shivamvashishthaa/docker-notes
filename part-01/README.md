@@ -15,6 +15,49 @@ Welcome to **Part 1** of the Docker Mastery Notes. In this section, we will cove
 
 ---
 
+## Virtual Machine vs Container
+### 1. Virtual Machine (VM) kya hoti hai?  
+Virtual Machine ek software-based computer hai jo physical machine ke hardware resources use karke apna independent operating system run karti hai.
+
+
+![images](../images/gX7cCLI8wxamAr7q8y8ZIePAsh-YmYW2Yc2y5k_1N5ugDXUPgLmBY9G-iRNi1iWWu1Mo6QyRVkuvsz3XiIjucIm4MzX9V_A3JHOZXZ0jsq-X353LagseZitEZzyyfk_OEYGcD7OOEVqqHbeMG1Zkt3nZsDDhpNGAfrYLWJQ7OWhkuOvE86m3HRzJomSqE-YI.jpeg)
+
+Suppose tumhare Black server par:
+- Ubuntu Host OS
+- VM 1: Ubuntu
+- VM 2: Windows
+- VM 3: Ubuntu
+Har VM ka apna Guest OS aur virtual hardware hota hai.
+
+Problem: Har VM ko separate operating system maintain karna padta hai. Isliye resource overhead comparatively high hota hai.
+### 2. Container kya hota hai?
+Container ek isolated environment hai jisme application aur uski required dependencies package hoti hain.
+
+Containers host Linux kernel share karte hain.
+
+![images](../images/1.jpeg)
+
+Example:
+
+Black server par:
+- Container 1: MiniOrder Spring Boot
+- Container 2: PostgreSQL
+- Container 3: Redis
+- Container 4: Nginx
+In sabke liye separate guest OS boot karna required nahi hai.
+### 3. VM vs Container
+
+| Feature | Virtual Machine | Container |
+| :--- | :--- | :--- |
+| **OS** | Separate guest OS | Host kernel shared |
+| **Startup** | Generally slower | Generally faster |
+| **Resource overhead** | Higher | Usually lower |
+| **Isolation** | Hardware virtualization | OS-level isolation |
+| **Portability** | VM image	| Container image |
+| **Usage** | Full OS workloads | Application deployment |
+		
+---        
+
 ## 1. What is Docker?
 
 Docker is an open-source platform that enables developers to build, ship, and run applications in **containers**. 
@@ -32,6 +75,8 @@ Understanding the core components of Docker is crucial for interviews.
 2.  **Docker Daemon (`dockerd`):** The background service that listens to Docker API requests and manages Docker objects (Images, Containers, Networks, Volumes).
 3.  **Docker Registry:** A storage and distribution system for Docker images (e.g., Docker Hub, AWS ECR). 
 4.  **Docker Objects:** Images, Containers, Networks, Volumes, Plugins.
+
+![image](../images/nZGa2jb6k3eKZDbwo45g2nKVJMySoB3XijA9meaEtPludTi4ra0opAJDvkPJqezz9mU355yvIihLlO0RLo1SaUacR4Vt7n8R6RXzXc2JiEycd5JpY6VXumOfgkL2UiKj_oXfNG4tj5WHmXa7xE7yjFVjE3wG2vHNz9WT7uDgj9EbDrwvY6t_KvdBeMIluNaA.jpeg)
 
 **Flow:** `Docker Client` ➔ `REST API` ➔ `Docker Daemon` ➔ `Docker Registry` (if pulling/pushing images)
 
