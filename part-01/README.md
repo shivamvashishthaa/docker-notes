@@ -35,7 +35,7 @@ Container ek isolated environment hai jisme application aur uski required depend
 
 Containers host Linux kernel share karte hain.
 
-![images](../images/1.jpeg)
+![images](../images/container.jpeg)
 
 Example:
 
