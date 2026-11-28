@@ -37,6 +37,8 @@ Matlab:
 - Lekin configured health-check command repeatedly fail ho rahi hai.
 - Application expected tarike se respond nahi kar rahi ho sakti.
 
+![image](../images/2.jpeg)
+
 ## 2. Docker Ke Health Status
 
 Docker mein 3 important health statuses hote hain:
