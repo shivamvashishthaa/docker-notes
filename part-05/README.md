@@ -25,6 +25,8 @@ A **Docker Registry** is a storage and distribution system for Docker images.
 
 **Analogy:** Just like GitHub stores your code, Docker Registry stores your Docker images.
 
+![images](../images/dockerfileflow.jpeg)
+
 ---
 
 ## 2. Types of Docker Registries
